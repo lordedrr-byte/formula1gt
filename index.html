@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formula1GT | فرمولا وان جی تی</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Tahoma, 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #1a1a1a;
+            line-height: 1.7;
+        }
+
+        /* هدر */
+        header {
+            background: #111;
+            color: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: bold;
+            color: #e10600;
+        }
+
+        .logo span {
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 25px;
+            font-size: 0.95rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #e10600;
+        }
+
+        /* هیرو */
+        .hero {
+            background: linear-gradient(135deg, #111 0%, #222 100%);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.4rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #e10600;
+            color: white;
+            padding: 14px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #c00500;
+            transform: translateY(-2px);
+        }
+
+        /* بخش‌ها */
+        section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: #e10600;
+            margin: 12px auto 0;
+        }
+
+        /* اخبار */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .news-card {
+            background: #f8f8f8;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+
+        .news-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            background: #ddd;
+        }
+
+        .news-content {
+            padding: 20px;
+        }
+
+        .news-content h3 {
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+            color: #111;
+        }
+
+        .news-content p {
+            font-size: 0.95rem;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .news-date {
+            font-size: 0.85rem;
+            color: #e10600;
+        }
+
+        /* درباره */
+        .about {
+            background: #f4f4f4;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: 0 auto 25px;
+            font-size: 1.05rem;
+        }
+
+        /* فوتر */
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        footer a {
+            color: #e10600;
+            text-decoration: none;
+        }
+
+        footer .social {
+            margin: 20px 0;
+        }
+
+        footer .social a {
+            margin: 0 12px;
+            font-size: 1.1rem;
+        }
+
+        /* موبایل */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 12px;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- هدر -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">Formula<span>1</span>GT</div>
+            <nav>
+                <a href="#news">اخبار</a>
+                <a href="#about">درباره ما</a>
+                <a href="" target="_blank">کانال تلگرام</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- هیرو -->
+    <section class="hero">
+        <div class="container">
+            <h1>Formula1GT | فرمولا وان جی تی 🏁</h1>
+            <p>از پیست تا جاده، جدیدترین اخبار فرمول یک و خودروها</p>
+            <a href="" target="_blank" class="btn">عضویت در کانال تلگرام</a>
+        </div>
+    </section>
+
+    <!-- اخبار -->
+    <section id="news">
+        <div class="container">
+            <h2 class="section-title">آخرین اخبار</h2>
+
+            <div class="news-grid">
+
+                <!-- ========== خبر ۱ ========== -->
+                <div class="news-card">
+                    <img src="" alt="خبر">
+                    <div class="news-content">
+                        <h3>عنوان خبر اول را اینجا بنویس</h3>
+                        <p>خلاصه کوتاه خبر را در این قسمت قرار بده. چند خط کافی است تا خواننده جذب شود...</p>
+                        <div class="news-date">۱۶ آذر ۱۴۰۴</div>
+                    </div>
+                </div>
+
+                <!-- ========== خبر ۲ ========== -->
+                <div class="news-card">
+                    <img src="" alt="خبر">
+                    <div class="news-content">
+                        <h3>عنوان خبر دوم</h3>
+                        <p>اینجا می‌تونی خلاصه خبر رو بنویسی. بعداً راحت عوضش کن.</p>
+                        <div class="news-date">۱۵ آذر ۱۴۰۴</div>
+                    </div>
+                </div>
+
+                <!-- ========== خبر ۳ ========== -->
+                <div class="news-card">
+                    <img src="" alt="خبر">
+                    <div class="news-content">
+                        <h3>عنوان خبر سوم</h3>
+                        <p>برای اضافه کردن خبر جدید، کافیه یکی از این کارت‌ها رو کپی کنی و اطلاعاتش رو عوض کنی.</p>
+                        <div class="news-date">۱۴ آذر ۱۴۰۴</div>
+                    </div>
+                </div>
+
+                <!-- 
+                ==============================
+                خبر جدید می‌خوای اضافه کنی؟
+                یکی از کارت‌های بالا رو کامل کپی کن
+                و همینجا بچسبون، بعد عنوان و متن و تاریخ رو عوض کن
+                ==============================
+                -->
+
+            </div>
+        </div>
+    </section>
+
+    <!-- درباره ما -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">درباره Formula1GT</h2>
+            <p>
+                کانال <strong>فرمولا وان جی تی</strong> مرجع اخبار روز فرمول یک و دنیای خودرو به زبان فارسی است.
+                ما تلاش می‌کنیم جدیدترین اتفاقات پیست، نقل‌وانتقالات، نتایج مسابقات و اخبار جذاب خودرویی را در سریع‌ترین زمان ممکن به شما برسانیم.
+            </p>
+            <a href="" target="_blank" class="btn">ورود به کانال</a>
+        </div>
+    </section>
+
+    <!-- فوتر -->
+    <footer>
+        <div class="container">
+            <h3>Formula1GT</h3>
+            <div class="social">
+                <a href="" target="_blank">کانال تلگرام</a> |
+                <a href="" target="_blank">گروه</a> |
+                <a href="" target="_blank">ارتباط با ادمین</a>
+            </div>
+            <p style="margin-top: 15px; font-size: 0.9rem; opacity: 0.7;">
+                © ۲۰۲۶ Formula1GT - تمامی حقوق محفوظ است
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
